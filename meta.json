@@ -1,0 +1,88 @@
+{
+ "flows": [
+  {
+   "channel": "Google",
+   "ad": "Znajdź promocje na produkty z Twojej listy",
+   "headline": "Find deals on the products on your list",
+   "paywall_opens_on": "Your list and your deals, without the ads; the year pre-selected at $1.33 a month",
+   "note": "asks where she shops, then shows her list with two items on offer and your deals tab before any price"
+  },
+  {
+   "channel": "Google",
+   "ad": "Twórz listy głosowo · NOWOŚĆ",
+   "headline": "Make your lists by voice",
+   "paywall_opens_on": "Your assistant, with no limit: your Free and Premium table, the AI Assistant first",
+   "note": "a list said out loud, sorted into your aisles, before Premium"
+  },
+  {
+   "channel": "Google",
+   "ad": "Wspólna lista zakupów",
+   "headline": "One shared shopping list for the whole family",
+   "paywall_opens_on": "One Premium for the whole household: Apple Family Sharing and a review about shopping together",
+   "note": "asks who shops with her, then sends your invite card in the first minute"
+  }
+ ],
+ "today": {
+  "text": "every install opens on a screen of Premium features, closed with the ✕ on the left, whatever ad it came from",
+  "source": "audit_frames"
+ },
+ "prices": {
+  "yearly": "$15.99",
+  "monthly": "$1.99",
+  "per_month_on_yearly": "$1.33",
+  "saving": "33%",
+  "pl_yearly": "29,99 zł",
+  "pl_monthly": "4,99 zł",
+  "pl_per_month_on_yearly": "2,50 zł",
+  "pl_saving": "50%",
+  "trial": "none",
+  "source": "US and Polish App Store listings (in-app purchases); no free trial per the Listonic help centre"
+ },
+ "asks": [],
+ "paywall": {
+  "headline": "Your list and your deals, without the ads",
+  "uses_answers": false
+ },
+ "rebuild": "each Google ad opens its own first launch: the ad’s promise first, one question from the ad, a first list before Premium, Premium led by what the ad sold with the year as a monthly price, and a second ask at the AI Assistant’s limit",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Open on the ad’s promise, then ask one thing",
+   "screen": "One question",
+   "outcome": "CR +10–20%"
+  },
+  {
+   "n": 2,
+   "title": "A first list before Premium",
+   "screen": "First list",
+   "outcome": "CR +5–15%"
+  },
+  {
+   "n": 3,
+   "title": "Lead Premium with what the ad sold",
+   "screen": "Premium",
+   "outcome": "CR +5–15%"
+  },
+  {
+   "n": 4,
+   "title": "Show the year as a monthly price",
+   "screen": "Premium",
+   "outcome": "ARPU +10–15%"
+  },
+  {
+   "n": 5,
+   "title": "Ask again at the assistant’s limit",
+   "screen": "At the limit",
+   "outcome": "CR +5–10%"
+  }
+ ],
+ "outcome": {
+  "cr": "+20%",
+  "arpu": "+15%"
+ },
+ "languages": [
+  "en",
+  "pl"
+ ],
+ "liveUrl": "https://eddieatadapty.github.io/listonic-flow-rebuild/"
+}
